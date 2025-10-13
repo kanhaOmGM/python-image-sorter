@@ -140,7 +140,7 @@ shutil.copy(str(img_path), TEXT_FOLDER / img_path.name)  # Instead of shutil.mov
 
 ## License
 
-Free to use and modify for personal or commercial projects.
+MIT License
 
 ## Contributing
 
